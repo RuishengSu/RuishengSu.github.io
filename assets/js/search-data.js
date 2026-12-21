@@ -86,7 +86,7 @@ ninja.data = [{
           section: "News",},{id: "news-i-am-serving-as-an-area-chair-at-miccai-2026",
           title: 'I am serving as an area chair at MICCAI 2026.',
           description: "",
-          section: "News",},{id: "news-the-6th-edition-of-our-workshop-will-have-an-extended-scope-on-imaging-and-treatment-challenges-for-stroke-and-other-neurovacular-diseases-switch-2026-accepted-to-be-held-at-miccai-2026-in-abu-dhabi-uae-we-will-be-hosting-a-full-day-program-on-neurovascular-image-analysis-we-look-forward-to-seeing-you-at-miccai-2026",
+          section: "News",},{id: "news-the-6th-edition-of-our-workshop-will-have-an-extended-scope-on-imaging-and-treatment-challenges-for-stroke-and-other-neurovacular-diseases-switch-2026-accepted-to-be-held-at-miccai-2026-in-strasbourg-france-we-will-be-hosting-a-full-day-program-on-neurovascular-image-analysis-we-look-forward-to-seeing-you-at-miccai-2026",
           title: 'The 6th edition of our Workshop will have an extended scope on Imaging...',
           description: "",
           section: "News",},{id: "news-our-topaneu-2026-challenge-multimodal-vessel-specific-intracranial-aneurysm-classification-and-segmentation-challenge-is-accepted-at-miccai-2026-together-with-switch-workshop-2026-isles-2026-topbrain-2026-we-will-be-hosting-a-full-day-program-on-neurovascular-image-analysis",
